@@ -69,3 +69,10 @@ supabase/update4.sql  product pictures    /  order, each once.
    - Each product card in **Products & Stock** (and product detail view) now has a `🗑️ Delete` button (`H.delprod`) to delete newly added products.
 4. **How to Modify / Deploy**:
    - Upload `js/khata2.js` and `js/rview.js` to your GitHub repository (keeping all other files as they are) and run the bottom section of `supabase/update5.sql` in Supabase SQL Editor.
+
+## Update 7 (theme fixes, 5 colour themes, language button, profile pictures)
+No new SQL needed. Upload: index.html, css/style.css, js/app.js, README.md (same folders).
+- Top-bar highlight fixed: the pill is now measured inside the same box as the links and moves at the same speed as the text colour, in English and Urdu.
+- Top bar buttons: 🌙/☀️ light-dark, a language button (اردو / EN) in the same style, and 🎨 for 5 colour themes (Gold, Emerald, Ocean, Rose, Violet). Each colour has a light and dark version. Also in Settings → Appearance.
+- Profile picture: Settings → My profile picture. Shown beside the user's name at the top (each user has their own). Without a picture the first letter of the name is shown.
+- Change colours: css/style.css → search `data-color=`. Names/swatches: js/app.js → `const COLORS`.
